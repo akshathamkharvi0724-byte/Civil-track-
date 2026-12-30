@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CivilTrack</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f5f9;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 { color: #174a75; }
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px auto;
+            border-radius: 15px;
+            max-width: 400px;
+        }
+        button {
+            background: #174a75;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🏗️ CivilTrack</h1>
+    <p>Building a better community together</p>
+
+    <div class="card">
+        <h2>Report a Problem</h2>
+        <input id="problem" placeholder="Enter problem">
+        <br><br>
+        <input id="location" placeholder="Enter location">
+        <br><br>
+        <button onclick="report()">Submit Report</button>
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function report() {
+            let p = document.getElementById("problem").value;
+            let l = document.getElementById("location").value;
+
+            if (p && l) {
+                document.getElementById("result").innerText =
+                    "Report submitted successfully!";
+            } else {
+                document.getElementById("result").innerText =
+                    "Please fill all details.";
+            }
+        }
+    </script>
+</body>
+</html>
